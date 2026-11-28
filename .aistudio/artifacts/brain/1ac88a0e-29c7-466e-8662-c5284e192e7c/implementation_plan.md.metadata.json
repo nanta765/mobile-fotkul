@@ -1,0 +1,6 @@
+{
+  "summary":  "Rencana implementasi lengkap aplikasi Android Fotkul (Foto Kulkas) menggunakan Kotlin, Jetpack Compose, Material 3, arsitektur MVVM feature-first, Mode Demo/Mock JSON aktif default, serta lapisan Retrofit REST API yang siap dihubungkan ke backend Node.js/PostgreSQL.",
+  "updatedAt":  "2026-11-28T01:42:53.799066648Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

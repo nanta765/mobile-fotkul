@@ -1,0 +1,60 @@
+{
+  "id": "mp-week-01",
+  "weeklyBudget": 150000,
+  "estimatedTotalCost": 136500,
+  "servings": 1,
+  "vegetarian": false,
+  "halal": true,
+  "allergies": ["Kacang"],
+  "days": [
+    {
+      "dayName": "Senin",
+      "slots": [
+        { "slotId": "sen-siang", "period": "Siang", "recipeTitle": "Orak-Arik Telur Sawi Wortel", "estimatedCost": 7000, "cookTimeMinutes": 15 },
+        { "slotId": "sen-malam", "period": "Malam", "recipeTitle": "Tumis Ayam Kecap Praktis", "estimatedCost": 13500, "cookTimeMinutes": 20 }
+      ]
+    },
+    {
+      "dayName": "Selasa",
+      "slots": [
+        { "slotId": "sel-siang", "period": "Siang", "recipeTitle": "Tempe Orek Pedas Manis", "estimatedCost": 6500, "cookTimeMinutes": 15 },
+        { "slotId": "sel-malam", "period": "Malam", "recipeTitle": "Sup Tahu Bakso Bening", "estimatedCost": 12000, "cookTimeMinutes": 20 }
+      ]
+    },
+    {
+      "dayName": "Rabu",
+      "slots": [
+        { "slotId": "rab-siang", "period": "Siang", "recipeTitle": "Nasi Goreng Kos Akhir Bulan", "estimatedCost": 6000, "cookTimeMinutes": 12 },
+        { "slotId": "rab-malam", "period": "Malam", "recipeTitle": "Ayam Suwir Kemangi Rice Cooker", "estimatedCost": 14000, "cookTimeMinutes": 25 }
+      ]
+    },
+    {
+      "dayName": "Kamis",
+      "slots": [
+        { "slotId": "kam-siang", "period": "Siang", "recipeTitle": "Telur Dadar Padang Mini", "estimatedCost": 7500, "cookTimeMinutes": 15 },
+        { "slotId": "kam-malam", "period": "Malam", "recipeTitle": "Tumis Kangkung Terasi Tahu", "estimatedCost": 9500, "cookTimeMinutes": 12 }
+      ]
+    },
+    {
+      "dayName": "Jumat",
+      "slots": [
+        { "slotId": "jum-siang", "period": "Siang", "recipeTitle": "Mie Dok-Dok Telur Sawi", "estimatedCost": 8000, "cookTimeMinutes": 10 },
+        { "slotId": "jum-malam", "period": "Malam", "recipeTitle": "Tahu Telur Bumbu Kecap Pedas", "estimatedCost": 10500, "cookTimeMinutes": 15 }
+      ]
+    },
+    {
+      "dayName": "Sabtu",
+      "slots": [
+        { "slotId": "sab-siang", "period": "Siang", "recipeTitle": "Capcay Kuah Ekonomis", "estimatedCost": 11000, "cookTimeMinutes": 20 },
+        { "slotId": "sab-malam", "period": "Malam", "recipeTitle": "Ayam Teriyaki Teflon Hemat", "estimatedCost": 14500, "cookTimeMinutes": 20 }
+      ]
+    },
+    {
+      "dayName": "Minggu",
+      "slots": [
+        { "slotId": "min-siang", "period": "Siang", "recipeTitle": "Telur Balado Anak Kos", "estimatedCost": 8000, "cookTimeMinutes": 18 },
+        { "slotId": "min-malam", "period": "Malam", "recipeTitle": "Nasi Gila Sosis Sayur", "estimatedCost": 8500, "cookTimeMinutes": 15 }
+      ]
+    }
+  ]
+}

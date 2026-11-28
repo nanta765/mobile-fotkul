@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p-01",
+    "name": "Telur Ayam",
+    "category": "MAIN",
+    "amount": 6.0,
+    "unit": "butir",
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:30:00Z"
+  },
+  {
+    "id": "p-02",
+    "name": "Dada Ayam Fillet",
+    "category": "MAIN",
+    "amount": 250.0,
+    "unit": "gram",
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:30:00Z"
+  },
+  {
+    "id": "p-03",
+    "name": "Tahu Putih",
+    "category": "MAIN",
+    "amount": 4.0,
+    "unit": "kotak",
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:31:00Z"
+  },
+  {
+    "id": "p-04",
+    "name": "Sawi Hijau",
+    "category": "MAIN",
+    "amount": 1.0,
+    "unit": "ikat",
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:32:00Z"
+  },
+  {
+    "id": "p-05",
+    "name": "Wortel",
+    "category": "MAIN",
+    "amount": 2.0,
+    "unit": "buah",
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:33:00Z"
+  },
+  {
+    "id": "p-06",
+    "name": "Bawang Putih",
+    "category": "STAPLE",
+    "amount": null,
+    "unit": null,
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:34:00Z"
+  },
+  {
+    "id": "p-07",
+    "name": "Kecap Manis",
+    "category": "STAPLE",
+    "amount": null,
+    "unit": null,
+    "available": true,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:35:00Z"
+  },
+  {
+    "id": "p-08",
+    "name": "Saus Tiram",
+    "category": "STAPLE",
+    "amount": null,
+    "unit": null,
+    "available": false,
+    "bulkLevel": null,
+    "updatedAt": "2026-11-27T08:36:00Z"
+  },
+  {
+    "id": "p-09",
+    "name": "Beras Putih",
+    "category": "BULK",
+    "amount": null,
+    "unit": null,
+    "available": true,
+    "bulkLevel": "BANYAK",
+    "updatedAt": "2026-11-27T08:37:00Z"
+  },
+  {
+    "id": "p-10",
+    "name": "Minyak Goreng",
+    "category": "BULK",
+    "amount": null,
+    "unit": null,
+    "available": true,
+    "bulkLevel": "SEDANG",
+    "updatedAt": "2026-11-27T08:38:00Z"
+  }
+]

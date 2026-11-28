@@ -1,0 +1,6 @@
+{
+  "name": "Fotkul",
+  "description": "Foto kulkasmu, dapat resep hemat anak kos beserta estimasi biaya, menu mingguan, dan daftar belanja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

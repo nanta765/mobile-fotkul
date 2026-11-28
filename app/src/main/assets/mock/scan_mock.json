@@ -1,0 +1,52 @@
+{
+  "detected": [
+    {
+      "name": "Telur Ayam",
+      "category": "MAIN",
+      "estimatedCount": 4.0,
+      "unit": "butir",
+      "confidence": "high",
+      "bulkLevel": null
+    },
+    {
+      "name": "Tempe Papan",
+      "category": "MAIN",
+      "estimatedCount": 1.0,
+      "unit": "papan",
+      "confidence": "high",
+      "bulkLevel": null
+    },
+    {
+      "name": "Daun Bawang",
+      "category": "MAIN",
+      "estimatedCount": 2.0,
+      "unit": "batang",
+      "confidence": "low",
+      "bulkLevel": null
+    },
+    {
+      "name": "Tomat Merah",
+      "category": "MAIN",
+      "estimatedCount": 3.0,
+      "unit": "buah",
+      "confidence": "high",
+      "bulkLevel": null
+    },
+    {
+      "name": "Saus Sambal",
+      "category": "STAPLE",
+      "estimatedCount": 1.0,
+      "unit": "botol",
+      "confidence": "high",
+      "bulkLevel": null
+    },
+    {
+      "name": "Beras Putih",
+      "category": "BULK",
+      "estimatedCount": 1.0,
+      "unit": "wadah",
+      "confidence": "low",
+      "bulkLevel": "SEDANG"
+    }
+  ]
+}

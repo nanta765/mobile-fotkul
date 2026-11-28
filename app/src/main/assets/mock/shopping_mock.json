@@ -1,0 +1,16 @@
+{
+  "items": [
+    { "id": "s-01", "name": "Bawang Bombay", "amount": 2.0, "unit": "buah", "estimatedPrice": 5000, "purchased": false },
+    { "id": "s-02", "name": "Saus Tiram (Sachet)", "amount": 2.0, "unit": "bungkus", "estimatedPrice": 3500, "purchased": false },
+    { "id": "s-03", "name": "Cabai Rawit Merah", "amount": 100.0, "unit": "gram", "estimatedPrice": 6000, "purchased": false },
+    { "id": "s-04", "name": "Tauge Segar", "amount": 1.0, "unit": "bungkus", "estimatedPrice": null, "purchased": false },
+    { "id": "s-05", "name": "Tempe Papan", "amount": 2.0, "unit": "papan", "estimatedPrice": 8000, "purchased": false },
+    { "id": "s-06", "name": "Bawang Merah", "amount": 150.0, "unit": "gram", "estimatedPrice": 7500, "purchased": true },
+    { "id": "s-07", "name": "Garam Dapur", "amount": 1.0, "unit": "bungkus", "estimatedPrice": 3000, "purchased": true },
+    { "id": "s-08", "name": "Kangkung", "amount": 2.0, "unit": "ikat", "estimatedPrice": 5000, "purchased": true }
+  ],
+  "summary": {
+    "totalEstimatedCost": 38000,
+    "unknownPriceCount": 1
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "recipes": [
+    {
+      "id": "r-01",
+      "title": "Orak-Arik Telur Sawi Wortel",
+      "cookTimeMinutes": 15,
+      "servings": 2,
+      "ingredients": [
+        { "name": "Telur Ayam", "amount": 3.0, "unit": "butir", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Sawi Hijau", "amount": 1.0, "unit": "ikat", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Wortel", "amount": 1.0, "unit": "buah", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Bawang Putih", "amount": 2.0, "unit": "siung", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Kecap Manis", "amount": 1.0, "unit": "sdm", "isStaple": true, "status": "AVAILABLE" }
+      ],
+      "steps": [
+        "Cincang halus bawang putih, iris tipis wortel, dan potong sawi hijau sepanjang 3 cm.",
+        "Panaskan sedikit minyak di wajan, tumis bawang putih hingga harum keemasan.",
+        "Masukkan telur, orak-arik setengah matang lalu geser ke pinggir wajan.",
+        "Masukkan wortel dan sawi hijau, tambahkan 3 sdm air dan kecap manis.",
+        "Aduk rata 3-4 menit hingga sayur layu segar, lalu sajikan hangat dengan nasi."
+      ],
+      "missingCount": 0,
+      "estimatedExtraCost": 0,
+      "priceUnknownCount": 0,
+      "badge": "Lengkap"
+    },
+    {
+      "id": "r-02",
+      "title": "Tumis Ayam Kecap Praktis",
+      "cookTimeMinutes": 20,
+      "servings": 2,
+      "ingredients": [
+        { "name": "Dada Ayam Fillet", "amount": 250.0, "unit": "gram", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Bawang Putih", "amount": 3.0, "unit": "siung", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Kecap Manis", "amount": 2.0, "unit": "sdm", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Bawang Bombay", "amount": 1.0, "unit": "buah", "isStaple": false, "status": "MISSING" },
+        { "name": "Saus Tiram", "amount": 1.0, "unit": "sdm", "isStaple": true, "status": "MISSING" }
+      ],
+      "steps": [
+        "Potong dadu dada ayam fillet, cuci bersih lalu tiriskan.",
+        "Tumis bawang putih cincang dan irisan bawang bombay sampai wangi.",
+        "Masukkan ayam, masak hingga berubah warna menjadi putih merata.",
+        "Tuang kecap manis, saus tiram, dan sedikit air, aduk hingga bumbu meresap.",
+        "Masak 5 menit sampai kuah mengental, angkat dan sajikan."
+      ],
+      "missingCount": 2,
+      "estimatedExtraCost": 8500,
+      "priceUnknownCount": 0,
+      "badge": "Kurang 2 bahan"
+    },
+    {
+      "id": "r-03",
+      "title": "Tahu Telur Bumbu Kecap Pedas",
+      "cookTimeMinutes": 15,
+      "servings": 1,
+      "ingredients": [
+        { "name": "Tahu Putih", "amount": 2.0, "unit": "kotak", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Telur Ayam", "amount": 2.0, "unit": "butir", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Kecap Manis", "amount": 2.0, "unit": "sdm", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Cabai Rawit", "amount": 5.0, "unit": "buah", "isStaple": false, "status": "MISSING" },
+        { "name": "Tauge", "amount": 50.0, "unit": "gram", "isStaple": false, "status": "UNKNOWN" }
+      ],
+      "steps": [
+        "Potong tahu dadu kecil, campurkan dengan kocokan telur dan sejumput garam.",
+        "Goreng campuran tahu telur di wajan anti lengket hingga kedua sisi kecokelatan.",
+        "Haluskan cabai rawit dan bawang putih, campur dengan kecap manis dan sedikit air hangat.",
+        "Siram sambal kecap ke atas tahu telur dan taburi tauge segar."
+      ],
+      "missingCount": 1,
+      "estimatedExtraCost": null,
+      "priceUnknownCount": 1,
+      "badge": "Kurang 1 bahan"
+    },
+    {
+      "id": "r-04",
+      "title": "Nasi Goreng Kos Akhir Bulan",
+      "cookTimeMinutes": 12,
+      "servings": 1,
+      "ingredients": [
+        { "name": "Beras Putih", "amount": 1.0, "unit": "porsi", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Telur Ayam", "amount": 1.0, "unit": "butir", "isStaple": false, "status": "AVAILABLE" },
+        { "name": "Bawang Putih", "amount": 2.0, "unit": "siung", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Kecap Manis", "amount": 1.5, "unit": "sdm", "isStaple": true, "status": "AVAILABLE" },
+        { "name": "Sawi Hijau", "amount": 0.5, "unit": "ikat", "isStaple": false, "status": "AVAILABLE" }
+      ],
+      "steps": [
+        "Tumis bawang putih geprek bersama telur orak-arik.",
+        "Masukkan nasi dingin dan sawi hijau yang sudah dipotong kecil.",
+        "Tuang kecap manis dan aduk cepat dengan api besar selama 3 menit.",
+        "Koreksi rasa, sajikan di piring selagi panas."
+      ],
+      "missingCount": 0,
+      "estimatedExtraCost": 0,
+      "priceUnknownCount": 0,
+      "badge": "Lengkap"
+    }
+  ],
+  "usage": {
+    "used": 1,
+    "limit": 3,
+    "isPremium": false
+  }
+}
